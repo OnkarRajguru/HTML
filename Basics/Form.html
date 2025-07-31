@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form_tag</title>
+</head>
+<body>
+    <form method="get">
+        <fieldset>
+            <legend>Information</legend>
+
+            <label for="name">Name :</label>
+            <input type="text" id="name" placeholder="Enter your Name">
+
+            <br> <br>
+            <label for="Email">Email :</label>
+            <input type="email">
+            <br><br>
+
+            <label for="password">Password :</label>
+            <input type="password" placeholder="Enter password" pattern="[A-Za-z0-9#@]{3,8}">
+            <br> <br>
+
+            <label for="gender">Gender :</label>
+            <input type="radio" value="male" name="gender">
+            <label for="">Male</label>
+            <input type="radio" value="female" name="gender">
+            <label for="">Female</label>
+            <input type="radio" value="others" name="gender">
+            <label for="">Others</label>
+            <br><br>
+
+            <label for="Skills">Skills :</label>
+            <input type="checkbox">
+            <label for="">HTML</label>
+            <input type="checkbox">
+            <label for="">CSS</label>
+            <input type="checkbox">
+            <label for="">JS</label>
+            <br> <br>
+
+            <label for="qualification">Qualification :</label>
+            <select name="Qualification" id="qualification">
+                <optgroup label="B.Tech">
+                    <option value="">Computer</option>
+                    <option value="">Civil</option>
+                    <option value="">Mechanical</option>
+                    <option value="">Electrical</option>
+                </optgroup>
+            </select>
+            <br> <br>
+
+            <label for="DOJ">Date of Joining :</label>
+            <input type="date" >
+            <br><br>
+
+            <label for="">Percentage :</label>
+            <input type="range" name="percent" min="10" max="20" step="2">
+            <br><br>
+
+            <label for="">Resume :</label>
+            <input type="file">
+            <br><br>
+
+            <label for="address">Address :</label>
+            <textarea name="" id="address"></textarea>
+            <br><br>
+
+            <label for=""></label>
+            <input type="submit" name="" id="">
+        </fieldset>
+    </form>
+</body>
+</html>
